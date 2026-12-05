@@ -1,5 +1,5 @@
 # Hi, I'm Josh Roepke 👋
 
-I'm a Platform Engineer based in Toronto, Ontario. I build and operate Kubernetes clusters and I'm most interested in networking and untangling complex problems. In my spare time I tinker with my Neovim setup.
+I'm a Platform Engineer based in Toronto, Ontario. I build and operate Kubernetes clusters and I'm most interested in networking, optimizing, automation and untangling complex problems.
 
-- 🔗 Find me on [LinkedIn](https://linkedin.com/in/joshroepke)
+🔗 Find me on [Linkedin](https://linkedin.com/in/joshroepke):
