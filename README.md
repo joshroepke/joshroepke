@@ -1,5 +1,5 @@
 # Hi, I'm Josh Roepke 👋
 
-I'm a Platform Engineer based in Toronto, Canada. I build and operate Kubernetes clusters and I'm most interested in networking, automation, improving and optimizing, and untangling complex problems.
+I'm a Platform Engineer based in Toronto, Canada. I build and operate Kubernetes clusters, and cloud infrastructure. I'm most interested in networking, automation and untangling complex problems.
 
-🔗 Find me on [Linkedin](https://linkedin.com/in/joshroepke)
+🔗 Find me on [LinkedIn](https://linkedin.com/in/joshroepke)
